@@ -1,0 +1,252 @@
+*{
+    padding: 0;
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #011c40;
+}
+h1,h2,h3,h4,h5,h6,p{
+    color: #0c6ba6 ;
+}
+
+.home{
+    width: 100%;
+    height: 100vh;
+    background-image: url(image/home2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.nav{
+    width: 100%;
+    height: 100px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 60px;
+    height: 60px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pages{
+    height:50px ;
+    width: 40%;
+    background-color:transparent;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.pages a{
+    text-decoration: none;
+    color: #023859;
+    font-size: 25px;
+    font-weight: 500;
+    transition-duration: 0.7s;
+}
+
+.page{
+    width: 140px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: #023859 3px solid;
+    transition-duration: 0.7s ;
+}
+
+.page a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
+.page:hover{
+    width: 140px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #023859;
+    border: #023859 3px solid;
+}
+
+.page:hover a{
+    color: #a7ebf2;
+}
+
+.main{
+    width: 100%;
+    height: 300px;
+    background-color: transparent ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column ;
+}
+
+.main table,th,td{
+    width: 70%;
+    height: 50%;
+    border: 1px solid #0a52b1;
+    border-style: groove;
+    color: #0a52b1 ;
+    font-weight: bold;
+}
+
+.main table td{
+    padding: 10px;
+}
+
+.add-course-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px; 
+    margin: 0 auto;
+}
+
+.add-course-form input[type="text"],
+.add-course-form input[type="number"],
+.add-course-form textarea {
+    width: 100%;
+    margin-bottom: 20px; 
+    padding: 15px 20px; 
+    font-size: 1.1rem;
+    color: #333;
+    border: 1px solid #777; 
+    border-radius: 4px; 
+    box-sizing: border-box; 
+}
+
+.add-course-form input::placeholder,
+.add-course-form textarea::placeholder {
+    color: #011c40;
+}
+
+.add-course-form textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    align-self: center; 
+    background-color: #00897b; 
+    color: white;
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition:  0.3s;
+}
+
+.submit-btn:hover {
+    background-color: green;
+}
+
+.add-course-form input, 
+.add-course-form textarea {
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #023859;
+}
+
+.add {
+    width: 100%;
+    height: auto; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.main h1{
+    font-size: 100px;
+    font-weight: 500;
+}
+
+.main h4{
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.footer{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media (max-width: 600px) {
+    body {
+        overflow-x: hidden; 
+    }
+
+    .nav {
+        width: 100%;
+        padding: 0 10px;
+        justify-content: space-between;
+    }
+
+    .pages {
+        width: 75%; 
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end; 
+        gap: 4px;
+    }
+
+    .page {
+        width: auto;
+        flex: 1; 
+        min-width: 0; 
+        border-width: 1px;
+        height: 35px;
+    }
+
+    .pages a {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+    .main {
+        width: 100%;
+        height: auto;
+        padding: 40px 10px; 
+        text-align: center;
+    }
+
+    .main h1 {
+        font-size: 12vw; 
+        width: 100%;
+        word-wrap: break-word;
+        line-height: 1.1;
+        margin-bottom: 10px;
+    }
+
+    .main h4 {
+        font-size: 16px;
+        width: 90%; 
+    }
+
+    .add-course-form {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    max-width: 500px; 
+    margin: 0 auto;
+}
+}
+
